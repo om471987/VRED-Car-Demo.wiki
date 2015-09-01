@@ -8,8 +8,12 @@ This car movement demo uses following technologies
 * Python 3.0
 * VRED 2016
 
-Please clone entire source code using 
+You can clone entire source code 
 
     git clone https://github.com/om471987/VRED-Car-Demo.git
+
+or download here
+
+[https://github.com/om471987/VRED-Car-Demo/blob/master/Executable.rar?raw=true](Download entire project here)
 
 ![window](https://github.com/om471987/VRED-Car-Demo/blob/master/resources/snapshot.JPG)
